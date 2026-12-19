@@ -1,0 +1,19 @@
+{
+  "name": "schalterlos",
+  "version": "1.0.0",
+  "description": "Deregister, transfer or register a car in Germany online, done for you: needs, all-in price.",
+  "author": {
+    "name": "Shoshin Labs",
+    "email": "hello@schalterlos.com"
+  },
+  "homepage": "https://schalterlos.com/agents",
+  "privacyPolicyUrl": "https://schalterlos.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/angelocastellani/schalterlos-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "schalterlos",
+    "car-registration-germany"
+  ]
+}

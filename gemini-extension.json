@@ -1,0 +1,11 @@
+{
+  "name": "schalterlos",
+  "version": "1.0.0",
+  "description": "Deregister, transfer or register a car in Germany online, done for you: needs, all-in price.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "schalterlos": {
+      "httpUrl": "https://schalterlos.com/mcp?src=gemini"
+    }
+  }
+}

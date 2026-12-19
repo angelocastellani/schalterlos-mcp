@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "schalterlos": {
+      "type": "http",
+      "url": "https://schalterlos.com/mcp?src=plugin"
+    }
+  }
+}
